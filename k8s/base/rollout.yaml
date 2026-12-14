@@ -21,14 +21,13 @@ spec:
             duration: 60s
         - setWeight: 100
   template:
-
     metadata:
       labels:
         app: shipfast-app
     spec:
       containers:
         - name: shipfast-app
-          image: ghcr.io/smjadyaser61-arch/shipfast-app:fd751dd64c9b408068dbae6c18025100f77884d6
+          image: ghcr.io/smjadyaser61-arch/shipfast-app:12ea7e07dbd85053b917176930268bf9952d14dd
           ports:
             - containerPort: 3000
           env:
